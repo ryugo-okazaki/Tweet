@@ -1,0 +1,93 @@
+	* {
+		box-sizing:border-box;
+	}
+	p {
+		padding:0px;
+		margin:0px;
+	}
+	div {
+		margin-bottom: 10px;
+	}
+	h1 {
+		border: 1px solid green;
+	    border-left: 15px solid green;
+    	padding-left: 5px;
+	}
+	div.err {
+	    color: red;
+	    font-weight: bold;
+	    background: #ffd3d3;
+	    border: 2px solid red;
+	    border-radius: 5px;
+	    padding: 5px;
+	}
+	div.msg {
+	    color: blue;
+	    font-weight: bold;
+	    background: #d3d3ff;
+	    border: 2px solid blue;
+	    border-radius: 5px;
+	    padding: 5px;
+	}
+	div.bbs {
+		color: green;
+	    background: #d3ffd3;
+	    border: 2px solid green;
+	    border-radius: 5px;
+	    padding: 5px;
+	}
+	div.bbs h2{
+		color: green;
+	    font-weight: bold;
+	    margin: 0px;
+	    font-size: 20px;
+	}
+	table {
+		margin-bottom: 10px;
+	}
+
+	td{
+		padding: 5px;
+    	background: #d8f2f5;
+    	width:300px;
+	}
+	td.title{
+    	background: #107f8c;
+    	color: white;
+    	font-weight: bold;
+    	width:150px;
+	}
+	td.btn{
+    	background: white;
+    	width:100px;
+	}
+
+	td input[type="text"] {
+		width:100%;
+	}
+	td textarea {
+		width:100%;
+		height:100px;
+	}
+	div.btn form {
+		float:left;
+		margin:0px 10px;
+		padding:5px;
+	}
+	.list{
+    	width:800px;
+	}
+	.list td.title{
+    	background: #107f8c;
+    	color: white;
+    	font-weight: bold;
+	}
+	.list td:nth-child(1){
+    	width:30%;
+	}
+	.list td:nth-child(2){
+    	width:60%;
+	}
+	.list td:nth-child(3){
+    	width:60%;
+	}
